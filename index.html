@@ -1,0 +1,393 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Port City Athletic FC | Official Website</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Remix Icon CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- ScrollReveal CDN -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        h1, h2, h3, .sports-font {
+            font-family: 'Barlow Condensed', sans-serif;
+        }
+
+        .hero {
+            background:
+                linear-gradient(to right, rgba(15, 23, 42, 0.95), rgba(15, 23, 42, 0.35)),
+                url('https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=2000&q=85');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .nav-link.active {
+            color: #16a34a;
+            border-bottom: 3px solid #16a34a;
+        }
+    </style>
+</head>
+
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Navigation Bar -->
+    <header class="bg-slate-950 text-white sticky top-0 z-50 shadow-lg">
+        <nav class="max-w-7xl mx-auto px-5 py-4 flex items-center justify-between">
+
+            <!-- Club Logo and Name -->
+            <a href="index.html" class="flex items-center gap-3">
+                <div class="bg-green-600 w-11 h-11 rounded-lg flex items-center justify-center">
+                    <i class="ri-shield-star-line text-2xl"></i>
+                </div>
+
+                <div>
+                    <h2 class="text-xl font-black sports-font uppercase tracking-wide">
+                        PORT CITY
+                    </h2>
+                    <p class="text-[10px] text-green-400 tracking-[3px] font-bold">
+                        ATHLETIC FC
+                    </p>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation Links -->
+            <div class="hidden md:flex items-center gap-7 text-sm font-semibold">
+                <a href="index.html" class="nav-link active pb-2">Home</a>
+                <a href="about.html" class="nav-link hover:text-green-400 pb-2">About</a>
+                <a href="squad.html" class="nav-link hover:text-green-400 pb-2">Squad</a>
+                <a href="matches.html" class="nav-link hover:text-green-400 pb-2">Matches</a>
+                <a href="news.html" class="nav-link hover:text-green-400 pb-2">News & Contact</a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="menu-toggle" class="md:hidden text-2xl" aria-label="Open navigation menu" aria-expanded="false">
+                <i class="ri-menu-line"></i>
+            </button>
+        </nav>
+
+        <!-- Mobile Navigation -->
+        <div id="mobile-menu" class="hidden md:hidden bg-slate-900 px-5 pb-5">
+            <a href="index.html" class="block py-3 border-b border-slate-700 text-green-400">Home</a>
+            <a href="about.html" class="block py-3 border-b border-slate-700">About</a>
+            <a href="squad.html" class="block py-3 border-b border-slate-700">Squad</a>
+            <a href="matches.html" class="block py-3 border-b border-slate-700">Matches</a>
+            <a href="news.html" class="block py-3">News & Contact</a>
+        </div>
+    </header>
+
+    <!-- Matchday Hero Section -->
+    <section class="hero min-h-[580px] flex items-center text-white">
+        <div class="max-w-7xl mx-auto px-6 py-20 w-full">
+
+            <div class="max-w-2xl">
+                <span class="inline-block bg-green-600 px-4 py-2 text-xs font-bold tracking-widest uppercase mb-6">
+                    The Pride of Port City
+                </span>
+
+                <h1 class="text-6xl md:text-8xl font-black uppercase leading-[0.9] mb-6">
+                    ONE CLUB.<br>
+                    ONE CITY.<br>
+                    <span class="text-green-500">ONE DREAM.</span>
+                </h1>
+
+                <p class="text-slate-200 text-base md:text-lg leading-relaxed mb-8 max-w-xl">
+                    Welcome to the official home of Port City Athletic FC.
+                    Discover our players, follow every match, and be part
+                    of the passion that brings our community together.
+                </p>
+
+                <div class="flex flex-wrap gap-4">
+                    <a href="squad.html" class="bg-green-600 hover:bg-green-700 px-7 py-4 font-bold uppercase text-sm transition">
+                        Meet The Squad <i class="ri-arrow-right-line ml-2"></i>
+                    </a>
+
+                    <a href="matches.html" class="border border-white hover:bg-white hover:text-slate-950 px-7 py-4 font-bold uppercase text-sm transition">
+                        View Fixtures
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Next Match Scoreboard -->
+    <section class="bg-green-600 text-white">
+        <div class="max-w-7xl mx-auto px-6 py-8">
+
+            <div class="flex flex-col lg:flex-row items-center justify-between gap-7">
+
+                <div>
+                    <p class="text-xs uppercase font-bold tracking-[3px] text-green-100">
+                        Matchday Spotlight
+                    </p>
+                    <h2 class="text-3xl sports-font font-black uppercase mt-1">
+                        Next Match
+                    </h2>
+                </div>
+
+                <!-- Home Team -->
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-white text-green-700 rounded-full flex items-center justify-center mx-auto mb-2">
+                        <i class="ri-shield-star-fill text-4xl"></i>
+                    </div>
+                    <h3 class="font-black uppercase">Port City</h3>
+                    <p class="text-xs text-green-100">Home</p>
+                </div>
+
+                <!-- Match Information -->
+                <div class="text-center">
+                    <h2 class="text-4xl sports-font font-black">VS</h2>
+                    <p class="text-sm font-bold mt-2">12 DECEMBER 2026</p>
+                    <p class="text-xs text-green-100 mt-1">Kick-off: 16:00 WAT</p>
+                </div>
+
+                <!-- Away Team -->
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-slate-950 text-white rounded-full flex items-center justify-center mx-auto mb-2">
+                        <i class="ri-football-fill text-4xl"></i>
+                    </div>
+                    <h3 class="font-black uppercase">Lagos Rangers</h3>
+                    <p class="text-xs text-green-100">Away</p>
+                </div>
+
+                <!-- Stadium Information -->
+                <div class="text-center lg:text-left">
+                    <p class="text-xs text-green-100 uppercase tracking-widest">Venue</p>
+                    <p class="font-bold mt-1">Port City Stadium</p>
+                    <p class="text-sm text-green-100">Lagos, Nigeria</p>
+                    <a href="matches.html" class="inline-block mt-3 text-sm underline font-bold">
+                        Full Match Schedule
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Club Statistics -->
+    <section class="bg-slate-950 text-white py-12">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+
+            <div class="reveal">
+                <i class="ri-calendar-event-line text-3xl text-green-500"></i>
+                <h2 class="text-4xl sports-font font-black mt-3">1998</h2>
+                <p class="text-xs uppercase tracking-widest text-slate-400 mt-2">Founded</p>
+            </div>
+
+            <div class="reveal">
+                <i class="ri-building-4-line text-3xl text-green-500"></i>
+                <h2 class="text-4xl sports-font font-black mt-3">35,000</h2>
+                <p class="text-xs uppercase tracking-widest text-slate-400 mt-2">Stadium Capacity</p>
+            </div>
+
+            <div class="reveal">
+                <i class="ri-trophy-line text-3xl text-green-500"></i>
+                <h2 class="text-4xl sports-font font-black mt-3">8</h2>
+                <p class="text-xs uppercase tracking-widest text-slate-400 mt-2">Major Trophies</p>
+            </div>
+
+            <div class="reveal">
+                <i class="ri-team-line text-3xl text-green-500"></i>
+                <h2 class="text-4xl sports-font font-black mt-3">120K+</h2>
+                <p class="text-xs uppercase tracking-widest text-slate-400 mt-2">Supporters</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Latest Club News -->
+    <section class="max-w-7xl mx-auto px-6 py-20">
+
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4 reveal">
+            <div>
+                <p class="text-green-600 font-bold text-xs uppercase tracking-[3px]">
+                    Inside The Club
+                </p>
+                <h2 class="text-5xl sports-font font-black uppercase mt-2">
+                    Latest News
+                </h2>
+            </div>
+
+            <a href="news.html" class="font-bold text-sm text-green-700 hover:text-green-900">
+                View All News <i class="ri-arrow-right-line"></i>
+            </a>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-7">
+
+            <!-- News Card One -->
+            <article class="bg-white shadow-sm border border-slate-200 overflow-hidden reveal">
+                <img src="https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=700&q=80"
+                     alt="Football players celebrating"
+                     class="w-full h-56 object-cover">
+
+                <div class="p-6">
+                    <span class="bg-green-100 text-green-700 text-xs px-3 py-1 font-bold uppercase">
+                        First Team
+                    </span>
+
+                    <p class="text-xs text-slate-400 mt-4">05 December 2026</p>
+
+                    <h3 class="text-2xl sports-font font-bold uppercase mt-2">
+                        Athletic Secure Important League Victory
+                    </h3>
+
+                    <p class="text-sm text-slate-500 mt-3 leading-relaxed">
+                        The team delivered an impressive performance
+                        to secure three valuable points in the league.
+                    </p>
+
+                    <a href="news.html" class="inline-block mt-5 text-green-700 font-bold text-sm">
+                        Read More <i class="ri-arrow-right-line"></i>
+                    </a>
+                </div>
+            </article>
+
+            <!-- News Card Two -->
+            <article class="bg-white shadow-sm border border-slate-200 overflow-hidden reveal">
+                <img src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=800&q=80"
+                     alt="Football training session"
+                     class="w-full h-56 object-cover">
+
+                <div class="p-6">
+                    <span class="bg-blue-100 text-blue-700 text-xs px-3 py-1 font-bold uppercase">
+                        Academy
+                    </span>
+
+                    <p class="text-xs text-slate-400 mt-4">02 December 2026</p>
+
+                    <h3 class="text-2xl sports-font font-bold uppercase mt-2">
+                        Young Talents Join Academy Development Programme
+                    </h3>
+
+                    <p class="text-sm text-slate-500 mt-3 leading-relaxed">
+                        Our academy continues its commitment to discovering
+                        and developing the next generation of footballers.
+                    </p>
+
+                    <a href="news.html" class="inline-block mt-5 text-green-700 font-bold text-sm">
+                        Read More <i class="ri-arrow-right-line"></i>
+                    </a>
+                </div>
+            </article>
+
+            <!-- News Card Three -->
+            <article class="bg-white shadow-sm border border-slate-200 overflow-hidden reveal">
+                <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=800&q=80"
+                     alt="Football stadium"
+                     class="w-full h-56 object-cover">
+
+                <div class="p-6">
+                    <span class="bg-amber-100 text-amber-700 text-xs px-3 py-1 font-bold uppercase">
+                        Community
+                    </span>
+
+                    <p class="text-xs text-slate-400 mt-4">28 November 2026</p>
+
+                    <h3 class="text-2xl sports-font font-bold uppercase mt-2">
+                        Club Announces Community Football Initiative
+                    </h3>
+
+                    <p class="text-sm text-slate-500 mt-3 leading-relaxed">
+                        Port City Athletic FC is expanding its community
+                        programme to support young football enthusiasts.
+                    </p>
+
+                    <a href="news.html" class="inline-block mt-5 text-green-700 font-bold text-sm">
+                        Read More <i class="ri-arrow-right-line"></i>
+                    </a>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- Club Call To Action -->
+    <section class="bg-green-600 text-white py-16">
+        <div class="max-w-7xl mx-auto px-6 text-center reveal">
+            <h2 class="text-5xl sports-font font-black uppercase">
+                Be Part Of The Journey
+            </h2>
+
+            <p class="max-w-xl mx-auto text-green-100 mt-4">
+                Stand with the team, support the players, and celebrate
+                every moment with Port City Athletic FC.
+            </p>
+
+            <a href="news.html" class="inline-block bg-slate-950 hover:bg-slate-800 px-8 py-4 mt-7 font-bold uppercase text-sm transition">
+                Contact The Club
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-white pt-14 pb-7">
+        <div class="max-w-7xl mx-auto px-6">
+
+            <div class="grid md:grid-cols-3 gap-10 pb-10 border-b border-slate-800">
+
+                <div>
+                    <h2 class="text-3xl sports-font font-black uppercase">
+                        PORT CITY ATHLETIC
+                    </h2>
+                    <p class="text-slate-400 text-sm mt-4 leading-relaxed">
+                        Official home of Port City Athletic FC.
+                        United by football, driven by passion,
+                        and committed to our community.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="font-bold uppercase mb-4">Quick Links</h3>
+                    <div class="flex flex-col gap-3 text-sm text-slate-400">
+                        <a href="about.html" class="hover:text-green-400">About The Club</a>
+                        <a href="squad.html" class="hover:text-green-400">First Team Squad</a>
+                        <a href="matches.html" class="hover:text-green-400">Fixtures & Results</a>
+                        <a href="news.html" class="hover:text-green-400">Club News</a>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="font-bold uppercase mb-4">Follow The Club</h3>
+                    <div class="flex gap-4 text-2xl text-slate-400">
+                        <a href="#" aria-label="Facebook" class="hover:text-green-400"><i class="ri-facebook-fill"></i></a>
+                        <a href="#" aria-label="Instagram" class="hover:text-green-400"><i class="ri-instagram-line"></i></a>
+                        <a href="#" aria-label="X" class="hover:text-green-400"><i class="ri-twitter-x-line"></i></a>
+                        <a href="#" aria-label="YouTube" class="hover:text-green-400"><i class="ri-youtube-line"></i></a>
+                    </div>
+                </div>
+
+            </div>
+
+            <p class="text-center text-xs text-slate-500 mt-7">
+                &copy; 2026 Port City Athletic FC. All Rights Reserved.
+            </p>
+
+        </div>
+    </footer>
+
+    <!-- Scroll To Top Button -->
+    <button id="scroll-top"
+            class="hidden fixed bottom-6 right-6 bg-green-600 hover:bg-green-700 text-white w-12 h-12 rounded-full shadow-lg z-40"
+            aria-label="Scroll to top">
+        <i class="ri-arrow-up-line text-2xl"></i>
+    </button>
+
+    <!-- Shared JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
